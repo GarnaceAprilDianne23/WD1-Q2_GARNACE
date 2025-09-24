@@ -1,1 +1,0 @@
-# WD1-Q2_GARNACE
